@@ -1,4 +1,4 @@
-IITG.ai Square One: Freshers Recruitment
+IITG.ai Square One
 
 Candidate: Saurav Kumar Varma
 Roll number: 260150052
