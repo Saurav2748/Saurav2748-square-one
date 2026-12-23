@@ -18,7 +18,8 @@ Task 1: Chess player rating (Elo) prediction
 Goal: predict white_elo and black_elo for every game from the move sequence and metadata. Metric: mean absolute error (MAE).
 
 Pipeline (all in task1/solution.ipynb)
-EDA. Checked dtypes, missing and disguised missing values, duplicates, and how ratings relate to each other and to game length. White and Black ratings are almost identical within a game (correlation about 0.99), so the task is mostly estimating one skill level per game.
+EDA. 
+Checked dtypes, missing and disguised missing values, duplicates, and how ratings relate to each other and to game length. White and Black ratings are almost identical within a game (correlation about 0.99), so the task is mostly estimating one skill level per game.
 Cleaning.
 Duplicate game_id rows are merged, taking the first non-missing value per column.
 Results written in many formats are mapped to one score (1, 0.5, 0). A missing result is filled only when the final position proves it (checkmate, stalemate, insufficient material).
